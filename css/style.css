@@ -1,0 +1,125 @@
+/* Arhan Traveller & Taxi — Tempo Traveller, Urbania & Taxi Service in Raipur
+   All page styles. Colours, fonts and hover effects live here; most layout is inline in index.html. */
+
+body{margin:0;background:#F5F7FA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+a{color:#C41A20}
+a:hover{color:#A3141A}
+.h{font-family:Montserrat,sans-serif;font-weight:700}
+.d{font-family:Anton,Impact,sans-serif !important;font-weight:400 !important;font-style:normal !important;text-transform:uppercase;letter-spacing:.01em !important;line-height:1.02 !important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;font:600 15px Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-or{background:#E3242B;color:#fff;box-shadow:0 12px 24px -12px rgba(227,36,43,.8)}
+.btn-or:hover{background:#C41A20;color:#fff}
+.btn-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.btn-line:hover{background:#fff;color:#0A2540}
+.navlink{color:#0A2540;text-decoration:none;font:600 14px Montserrat,sans-serif;padding:10px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.navlink:hover{color:#0B6FBE;border-color:#E3242B}
+.wm{font-family:Anton,Impact,sans-serif;color:#0B6FBE;text-transform:uppercase;letter-spacing:.01em;line-height:.9}
+.wsub{font:700 10.5px Montserrat,sans-serif;letter-spacing:.16em;color:#E3242B;text-transform:uppercase}
+.redline{height:4px;border-radius:4px;background:linear-gradient(90deg,#E3242B,rgba(227,36,43,0))}
+.hstep{background:#fff;border-radius:20px;padding:26px;border:1px solid #E6EDF5;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:all .25s}
+.hstep:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(11,111,190,.6);border-color:#B9D8F2}
+.hnum{font-family:Anton,Impact,sans-serif;font-size:56px;line-height:1;color:#E6F2FC;position:absolute;right:18px;top:12px}
+.desk{display:flex}
+.mob{display:none}
+@media (max-width:920px){.desk{display:none}
+.mob{display:flex}
+}
+.mbar{display:none}
+@media (max-width:720px){.mbar{display:flex}
+}
+.seg{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:transparent;color:#4B5568;font:600 13px Montserrat,sans-serif;cursor:pointer;transition:all .2s}
+.seg.on{background:#0B6FBE;color:#fff}
+.fld{display:flex;flex-direction:column;gap:4px;padding:10px 14px;border:1.5px solid #E3E8EF;border-radius:14px;background:#fff;min-width:0;transition:border-color .2s,box-shadow .2s}
+.fld:focus-within{border-color:#E3242B;box-shadow:0 0 0 4px rgba(227,36,43,.14)}
+.fld span{font:600 11px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5B6577}
+.fld input,.fld select{border:0;outline:none;font:500 15px Montserrat,sans-serif;color:#0A2540;background:transparent;width:100%;min-height:26px;padding:0}
+.stepper{width:36px;height:36px;border-radius:10px;border:1.5px solid #E3E8EF;background:#F5F7FA;color:#0A2540;font:600 18px Montserrat,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.stepper:hover{border-color:#E3242B;color:#E3242B}
+.iconbtn{width:44px;height:44px;border-radius:12px;border:1.5px solid #E3E8EF;background:#fff;color:#0A2540;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:all .2s}
+.iconbtn:hover{border-color:#E3242B;color:#E3242B;transform:rotate(180deg)}
+.fcard{background:#fff;border-radius:18px;overflow:hidden;border:2px solid transparent;box-shadow:0 10px 30px -20px rgba(15,27,45,.35);transition:all .25s;display:flex;flex-direction:column}
+.fcard:hover{transform:translateY(-6px);box-shadow:0 26px 40px -24px rgba(15,27,45,.45)}
+.fcard.on{border-color:#E3242B}
+.fcard img{transition:transform .5s}
+.fcard:hover img{transform:scale(1.06)}
+.chipo{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #E3E8EF;background:#fff;color:#1E2A3D;font:500 13px Montserrat,sans-serif;cursor:pointer;transition:all .2s}
+.chipo:hover{border-color:#E3242B}
+.chipo.on{background:#E3242B;border-color:#E3242B;color:#fff}
+.route{position:relative;border-radius:18px;overflow:hidden;border:0;padding:0;cursor:pointer;background:#0A2540;text-align:left;display:block;width:100%;height:200px}
+.route img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s,opacity .3s;opacity:.92}
+.route:hover img{transform:scale(1.08);opacity:.75}
+.route .rlabel{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(10,18,31,.9));color:#fff}
+.route .rcta{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font:600 12px Montserrat,sans-serif;color:#9FDCFF;opacity:0;transform:translateY(6px);transition:all .25s}
+.route:hover .rcta,.route:focus .rcta{opacity:1;transform:none}
+.svc{background:#fff;border:1.5px solid #EDF0F5;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:all .25s;text-decoration:none;color:#0A2540}
+.svc:hover{border-color:#E3242B;transform:translateY(-4px);box-shadow:0 20px 36px -26px rgba(227,36,43,.7);color:#0A2540}
+.faq{background:#fff;border:1px solid #E6EAF0;border-radius:14px;overflow:hidden}
+.faqq{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:16px 20px;background:none;border:0;cursor:pointer;font:600 15px Montserrat,sans-serif;color:#0A2540;text-align:left}
+.chev{transition:transform .25s;flex:none}
+.chev.on{transform:rotate(180deg)}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:none}
+}
+.rise{animation:rise .8s ease both}
+@keyframes drive{0%,100%{transform:translateX(0)}
+50%{transform:translateX(-6px)}
+}
+.drive{animation:drive 4s ease-in-out infinite}
+.recbadge{position:absolute;top:12px;left:12px;background:#E3242B;color:#fff;font:700 11px Montserrat,sans-serif;letter-spacing:.04em;padding:6px 10px;border-radius:999px}
+input[type=range]{accent-color:#E3242B;width:100%;height:28px}
+
+/* Anchor links stop below the sticky header */
+[id]{scroll-margin-top:96px}
+/* Desktop vs mobile header items */
+@media (min-width:921px){.mob{display:none!important}}
+@media (max-width:920px){.desk{display:none!important}}
+
+/* ===== Responsive layer: full-width layout, sticky header, swipe cards ===== */
+:root{--gut:clamp(16px,4vw,56px)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+#app>div>header{position:sticky!important;top:0;z-index:50}
+img{max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+.swipe{scrollbar-width:none}
+.swipe::-webkit-scrollbar{display:none}
+
+/* Tablet: card rows become one swipeable line (no orphan cards) */
+@media (max-width:1024px){
+  h1,h2{text-wrap:balance}
+  .swipe{
+    display:flex!important;flex-wrap:nowrap!important;
+    overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+    margin-left:calc(var(--gut)*-1)!important;margin-right:calc(var(--gut)*-1)!important;
+    padding:4px var(--gut) 16px!important;scroll-padding-inline:var(--gut);
+  }
+  .swipe>*{flex:0 0 calc((100% - 32px)/2.3)!important;scroll-snap-align:start}
+  .swipe.swipe-md>*{flex:0 0 calc((100% - 48px)/3.3)!important}
+  .swipe.swipe-sm>*{flex:0 0 auto!important;min-width:130px}
+  .grid2m{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .qgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .qgrid>:first-child{grid-column:1/-1!important}
+  .qgrid>:last-child{grid-column:1/-1}
+  .itin-side{min-height:460px!important}
+  [role=tablist]{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-self:stretch!important}
+  [role=tablist] .tab{justify-content:center;padding:0 8px}
+}
+
+/* Phones: one-row swipe carousels instead of long stacked lists */
+@media (max-width:760px){
+  .swipe{gap:14px!important}
+  .swipe>*{flex:0 0 82%!important;max-width:360px;scroll-snap-align:start;scroll-snap-stop:always}
+  .swipe.swipe-md>*{flex:0 0 68%!important}
+  .swipe.swipe-sm>*{flex:0 0 auto!important;min-width:116px;max-width:none}
+  .grid2m{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+  header a[href="#top"] img{height:48px!important}
+  .floaty,.bob{left:12px!important}
+  aside{position:static!important}
+  h1{letter-spacing:-.01em}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:760px){#top>img{width:100%!important;opacity:.55}}

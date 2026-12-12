@@ -1,333 +1,550 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arhan Traveller & Taxi — Tempo Traveller, Urbania & Taxi Service in Raipur</title>
-<meta name="description" content="Tempo Traveller, Force Urbania and taxi service in Raipur for family trips, corporate travel, weddings, airport runs and outstation tours. Call +91 78049 66009.">
-<meta property="og:title" content="Arhan Traveller & Taxi — Tempo Traveller, Urbania & Taxi Service in Raipur">
-<meta property="og:description" content="Tempo Traveller, Force Urbania and taxi service in Raipur for family trips, corporate travel, weddings, airport runs and outstation tours. Call +91 78049 66009.">
-<meta property="og:image" content="img/arh_hero.webp">
-<meta name="theme-color" content="#0B6FBE">
-<link rel="icon" href="img/arhan_mark.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/arh_hero.webp" fetchpriority="high">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<div id="app"></div>
-<noscript>Please enable JavaScript to view this website.</noscript>
 
-<!--
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arhan Traveller &amp; Taxi — Swift Dzire, Innova Crysta, Urbania &amp; 25-Seater Traveller in Raipur</title>
+  <meta name="description"
+    content="Swift Dzire, Toyota Innova Crysta, Force Urbania, Force Urbania Deluxe and 25-Seater Tempo Traveller in Raipur for family trips, corporate travel, weddings, airport runs and outstation tours. Call +91 78049 66009.">
+  <meta property="og:title"
+    content="Arhan Traveller &amp; Taxi — Swift Dzire, Innova Crysta, Urbania &amp; 25-Seater Traveller in Raipur">
+  <meta property="og:description"
+    content="Swift Dzire, Toyota Innova Crysta, Force Urbania, Force Urbania Deluxe and 25-Seater Tempo Traveller in Raipur for family trips, corporate travel, weddings, airport runs and outstation tours. Call +91 78049 66009.">
+  <meta property="og:image" content="img/arh_hero.jpg">
+  <meta name="theme-color" content="#0B6FBE">
+  <link rel="icon" href="img/arhan_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link rel="preload" as="image" href="img/arh_hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div id="app"></div>
+  <noscript>Please enable JavaScript to view this website.</noscript>
+
+  <!--
   PAGE MARKUP — edit text, images and sections right here.
   {{ name }}            shows a value from js/script.js
   <sc-for list="{{ items }}" as="item">   repeats its content for every item in a list
   <sc-if value="{{ flag }}">              shows its content only when the value is true
   onClick="{{ action }}"                  runs an action defined in js/script.js
+  class="rv"                            fades the element in on scroll (js/motion.js)
+  Lists (fleet, services, routes, FAQs…) and contact details are edited in js/script.js.
 -->
-<script type="text/html" id="page-template">
-<div style="min-height: 100vh; background: #F5F7FA; color: #0A2540; font-family: Montserrat, sans-serif; overflow-x: clip">
+  <script type="text/html" id="page-template">
+<div class="page">
 
-<!-- NAV -->
-<header style="position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); border-bottom: 1px solid #E6EDF5; box-shadow: 0 8px 24px -20px rgba(10,37,64,.4)">
-<div style="max-width: 1440px; margin: 0 auto; padding: 10px var(--gut); display: flex; align-items: center; justify-content: space-between; gap: 20px">
-<a href="#top" aria-label="Arhan Traveller &amp; Taxi — home" style="display: flex; align-items: center; text-decoration: none"><img fetchpriority="high" decoding="async" src="img/arhan_full.png" alt="Arhan Traveller &amp; Taxi" style="height: 62px; width: auto; display: block"></a>
-<nav class="desk" aria-label="Main" style="gap: 26px; align-items: center">
+<!-- ========== HEADER (sticky) ========== -->
+<header class="hdr">
+<div class="wrap hdr-in">
+<a href="#top" class="brand" aria-label="Arhan Traveller &amp; Taxi — home"><img src="img/arhan_logo.webp" alt="Arhan Traveller &amp; Taxi" width="131" height="62"></a>
+<nav class="nav desk" aria-label="Main">
 <a class="navlink" href="#fleet">Our Fleet</a>
 <a class="navlink" href="#services">Services</a>
 <a class="navlink" href="#routes">Routes</a>
+<a class="navlink" href="#how">How It Works</a>
 <a class="navlink" href="#faq">FAQ</a>
 <a class="navlink" href="#contact">Contact</a>
 </nav>
-<div style="display: flex; gap: 10px; align-items: center">
-<a class="btn desk" href="tel:+917804966009" style="min-height: 44px; padding: 0 14px; background: #EEF4FB; color: #0B6FBE; font-size: 14px">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>
-78049 66009</a>
-<a class="btn btn-or desk" href="#quote" style="min-height: 44px; font-size: 14px">Get a Quote</a>
-<button class="mob" type="button" aria-label="Open menu" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}" style="width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid #D5E3F1; background: #fff; color: #0A2540; align-items: center; justify-content: center; cursor: pointer">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
-</button>
+<div class="hdr-cta">
+<a class="callpill mailpill desk" href="mailto:{{ email }}"><span class="callpill-ic mailpill-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 7l8 6 8-6"></path></svg></span><span><small>Email us</small>{{ email }}</span></a>
+<a class="callpill desk" href="{{ tel }}"><span class="callpill-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><span><small>Call us</small>78049 66009</span></a>
+<a class="btn btn-red desk" href="#quote" onClick="{{ openQuote }}">Get a Quote</a>
+<a class="iconbtn mob mob-call" href="{{ tel }}" aria-label="Call 78049 66009"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></a>
+<button class="iconbtn mob" type="button" aria-label="Open menu" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
 </div>
 </div>
 <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
-<div style="padding: 8px 24px 20px; display: flex; flex-direction: column; gap: 2px; border-top: 1px solid #E6EDF5">
-<a class="navlink" href="#fleet" onClick="{{ closeMenu }}">Our Fleet</a>
-<a class="navlink" href="#services" onClick="{{ closeMenu }}">Services</a>
-<a class="navlink" href="#routes" onClick="{{ closeMenu }}">Routes</a>
-<a class="navlink" href="#faq" onClick="{{ closeMenu }}">FAQ</a>
-<a class="navlink" href="#contact" onClick="{{ closeMenu }}">Contact</a>
-<a class="btn btn-or" href="#quote" onClick="{{ closeMenu }}" style="margin-top: 10px">Get a Quote</a>
+<div class="mnav">
+<a href="#fleet" onClick="{{ closeMenu }}">Our Fleet</a>
+<a href="#services" onClick="{{ closeMenu }}">Services</a>
+<a href="#routes" onClick="{{ closeMenu }}">Routes</a>
+<a href="#how" onClick="{{ closeMenu }}">How It Works</a>
+<a href="#faq" onClick="{{ closeMenu }}">FAQ</a>
+<a href="#contact" onClick="{{ closeMenu }}">Contact</a>
+<a href="mailto:{{ email }}" onClick="{{ closeMenu }}">{{ email }}</a>
+<div class="mnav-cta"><a class="btn btn-blue" href="{{ tel }}">Call now</a><a class="btn btn-red" href="#quote" onClick="{{ openQuote }}">Get a Quote</a></div>
 </div>
 </sc-if>
 </header>
 
-<!-- HERO -->
-<section id="top" style="position: relative; background: #063E75; color: #fff; overflow: hidden">
-<img loading="lazy" decoding="async" class="drive" src="img/arh_hero.webp" alt="White Force tempo traveller on a mountain highway at sunset" style="position: absolute; top: 0; right: 0; width: 64%; height: 100%; object-fit: cover; display: block">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg,#063E75 32%,rgba(6,62,117,.78) 52%,rgba(6,62,117,.08) 80%)"></div>
-<div style="position: relative; max-width: 1440px; margin: 0 auto; padding: 72px var(--gut) 150px">
-<div class="rise" style="max-width: 560px; display: flex; flex-direction: column; gap: 20px">
-<span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.1); font: 600 12px Montserrat, sans-serif; letter-spacing: .14em">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="#E3242B" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path></svg>
-RAIPUR, CHHATTISGARH</span>
-<h1 class="h d" style="margin: 0; font-size: clamp(52px, 7.4vw, 96px)">Big Journeys.<br><span style="color: #7FD3FF">Better Together.</span></h1>
-<div class="redline" style="width: 180px"></div>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D5DCE8">Tempo Traveller, Force Urbania &amp; taxi service for family trips, corporate travel, weddings, airport runs and outstation tours.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="btn btn-or" href="#quote">Plan My Trip
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<a class="btn btn-line" href="#fleet">Explore Our Fleet</a>
+<main>
+
+<!-- ========== HERO: headline + booking card ========== -->
+<section id="top" class="ph">
+<img class="ph-img" fetchpriority="high" decoding="async" src="img/arh_hero.jpg" alt="White Force Urbania and Tempo Traveller on a mountain highway at sunset">
+<div class="ph-shade" aria-hidden="true"></div>
+<div class="wrap ph-in">
+<div class="ph-copy">
+<span class="ph-label">Swift Dzire · Innova Crysta · Force Urbania · 25-Seater Traveller</span>
+<h1 class="ph-h">Big journeys.<br>Better together.</h1>
+<p class="ph-p">Swift Dzire, Innova Crysta, Force Urbania, Urbania Deluxe and 25-Seater Tempo Traveller service in Raipur for family trips, corporate travel, weddings, airport runs and outstation tours.</p>
+<div class="ph-btns">
+<a class="btn btn-red btn-lg" href="#quote" onClick="{{ openQuote }}">Get a Quote</a>
+<a class="btn btn-ghost btn-lg" href="{{ tel }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>+91 78049 66009</a>
 </div>
+<ul class="ph-facts">
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg><span><b>4 – 25 seats</b>Dzire to 25-Seater Traveller</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"></path></svg><span><b>100% AC fleet</b>Safety-checked · pushback seats</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"></path></svg><span><b>Local &amp; outstation</b>From Raipur</span></li>
+</ul>
+</div>
+
+<div id="quote" class="bcard {{ readyCls }}">
+<div class="bcard-h"><b>Request a quote</b><span>Fill in your trip and get the price on WhatsApp.</span></div>
+<div class="utabs" role="group" aria-label="Trip type">
+<sc-for list="{{ tripTypes }}" as="t" hint-placeholder-count="4"><button type="button" class="utab {{ t.cls }}" aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for>
+</div>
+<div class="bfields">
+<div class="broute">
+<label class="bf"><span class="bf-dot"></span><span class="bf-in"><small>From</small><input type="text" placeholder="Pickup location" value="{{ from }}" onChange="{{ setFrom }}"></span></label>
+<label class="bf"><span class="bf-dot red"></span><span class="bf-in"><small>{{ toLabel }}</small><input type="text" placeholder="{{ toPlaceholder }}" value="{{ to }}" onChange="{{ setTo }}"></span></label>
+<button type="button" class="bswap" aria-label="Swap pickup and destination" onClick="{{ swap }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"></path></svg></button>
+</div>
+<div class="brow">
+<label class="bf2"><small>Travel date</small><input type="date" value="{{ date }}" onChange="{{ setDate }}"></label>
+<sc-if value="{{ isRound }}" hint-placeholder-val="{{ false }}"><label class="bf2"><small>Return date</small><input type="date" value="{{ ret }}" onChange="{{ setRet }}"></label></sc-if>
+</div>
+<div class="brow">
+<div class="bf2"><small>Travellers</small><div class="pax"><button type="button" class="stepper" aria-label="Fewer travellers" onClick="{{ dec }}">−</button><strong aria-live="polite">{{ pax }}</strong><button type="button" class="stepper" aria-label="More travellers" onClick="{{ inc }}">+</button></div></div>
+<label class="bf2"><small>Vehicle</small><select value="{{ vehicleId }}" onChange="{{ setVehicle }}"><sc-for list="{{ vehicleOptions }}" as="v" hint-placeholder-count="5"><option value="{{ v.id }}">{{ v.short }}</option></sc-for></select></label>
+</div>
+</div>
+<div class="bhint {{ hintCls }}"><span class="hint-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ hintIcon }}"></path></svg></span><span aria-live="polite">{{ hint }}</span></div>
+<a class="btn btn-wa btn-lg btn-block" href="{{ waQuote }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>Get Quote on WhatsApp</a>
+<p class="bnote">Prefer to talk? Call <a href="{{ tel }}">78049 66009</a></p>
 </div>
 </div>
 </section>
 
-<!-- QUOTE -->
-<section id="quote" style="position: relative; z-index: 5; max-width: 1440px; margin: -110px auto 0; padding: 0 var(--gut)">
-<div style="background: #fff; border-radius: 24px; padding: clamp(18px, 2.6vw, 30px); box-shadow: 0 30px 60px -30px rgba(15,27,45,.45); display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
-<div style="display: flex; align-items: center; gap: 12px">
-<span style="width: 46px; height: 46px; border-radius: 14px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"></path></svg></span>
-<div><h2 class="h d" style="margin: 0; font-size: 28px; color: #0B6FBE">Plan your trip</h2><p style="margin: 0; font-size: 13px; color: #5B6577">Get a quick quote on WhatsApp — usually within minutes.</p></div>
-</div>
-<div role="group" aria-label="Trip type" style="display: flex; flex-wrap: wrap; gap: 4px; background: #F1F4F8; padding: 4px; border-radius: 12px">
-<sc-for list="{{ tripTypes }}" as="t" hint-placeholder-count="4">
-<button type="button" class="seg {{ t.cls }}" aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button>
-</sc-for>
-</div>
-</div>
-<div class="qgrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; align-items: stretch">
-<div style="display: flex; gap: 8px; align-items: center; grid-column: span 2; min-width: 0">
-<label class="fld" style="flex: 1"><span>From</span><input type="text" placeholder="Pickup location" value="{{ from }}" onChange="{{ setFrom }}"></label>
-<button type="button" class="iconbtn" aria-label="Swap pickup and destination" onClick="{{ swap }}" style="flex: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"></path></svg></button>
-<label class="fld" style="flex: 1"><span>{{ toLabel }}</span><input type="text" placeholder="{{ toPlaceholder }}" value="{{ to }}" onChange="{{ setTo }}"></label>
-</div>
-<label class="fld"><span>Travel date</span><input type="date" value="{{ date }}" onChange="{{ setDate }}"></label>
-<sc-if value="{{ isRound }}" hint-placeholder-val="{{ false }}">
-<label class="fld"><span>Return date</span><input type="date" value="{{ ret }}" onChange="{{ setRet }}"></label>
-</sc-if>
-<div class="fld" style="justify-content: space-between"><span>Travellers</span>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
-<button type="button" class="stepper" aria-label="Fewer travellers" onClick="{{ dec }}">−</button>
-<strong class="h" style="font-size: 18px" aria-live="polite">{{ pax }}</strong>
-<button type="button" class="stepper" aria-label="More travellers" onClick="{{ inc }}">+</button>
-</div>
-</div>
-<label class="fld"><span>Vehicle</span>
-<select value="{{ vehicleId }}" onChange="{{ setVehicle }}">
-<sc-for list="{{ vehicleOptions }}" as="v" hint-placeholder-count="5"><option value="{{ v.id }}">{{ v.short }}</option></sc-for>
-</select>
-</label>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding-top: 4px">
-<div style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #3A4558; min-width: 0; flex: 1 1 320px">
-<span style="width: 34px; height: 34px; flex: none; border-radius: 50%; background: {{ hintBg }}; color: #fff; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ hintIcon }}"></path></svg></span>
-<span aria-live="polite">{{ hint }}</span>
-</div>
-<a class="btn btn-or" href="{{ waQuote }}" target="_blank" rel="noopener" style="flex: 0 1 auto">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path></svg>
-Get Quote on WhatsApp</a>
-</div>
+<!-- ========== VALUES STRIP ========== -->
+<section class="vals">
+<div class="wrap vals-in">
+<div class="val rv"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4"></path></svg></span><div><b>Safe &amp; reliable</b><span>Well-maintained vehicles and experienced drivers.</span></div></div>
+<div class="val rv" data-d="1"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg></span><div><b>Perfect for groups</b><span>One call covers 4 to 25 travellers.</span></div></div>
+<div class="val rv" data-d="2"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"></path></svg></span><div><b>Local &amp; outstation</b><span>City rides, airport runs and tours.</span></div></div>
+<div class="val rv" data-d="3"><span class="val-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10"></path></svg></span><div><b>Best value</b><span>Clear prices shared before you book.</span></div></div>
 </div>
 </section>
 
-<!-- TRUST -->
-<section style="max-width: 1440px; margin: 0 auto; padding: 34px var(--gut) 10px">
-<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 16px; background: #fff"><span style="width: 46px; height: 46px; border-radius: 12px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4"></path></svg></span><div><div class="h" style="font-weight: 600">Safe &amp; reliable</div><div style="font-size: 13px; color: #5B6577">Well-maintained vehicles</div></div></div>
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 16px; background: #fff"><span style="width: 46px; height: 46px; border-radius: 12px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg></span><div><div class="h" style="font-weight: 600">Perfect for groups</div><div style="font-size: 13px; color: #5B6577">Family, friends &amp; corporate</div></div></div>
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 16px; background: #fff"><span style="width: 46px; height: 46px; border-radius: 12px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"></path></svg></span><div><div class="h" style="font-weight: 600">Local &amp; outstation</div><div style="font-size: 13px; color: #5B6577">Within &amp; beyond Chhattisgarh</div></div></div>
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 16px; background: #fff"><span style="width: 46px; height: 46px; border-radius: 12px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10"></path></svg></span><div><div class="h" style="font-weight: 600">Best value</div><div style="font-size: 13px; color: #5B6577">Comfortable travel, fair rates</div></div></div>
-</div>
-</section>
-
-<!-- FLEET -->
-<section id="fleet" style="max-width: 1440px; margin: 0 auto; padding: 64px var(--gut) 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 26px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<span style="font: 700 13px Montserrat, sans-serif; color: #E3242B; letter-spacing: .04em">OUR FLEET</span>
-<h2 class="h d" style="margin: 0; font-size: clamp(34px, 4.2vw, 50px); color: #0B6FBE">Choose the right ride for your group</h2>
-</div>
-<div style="flex: 0 1 380px; background: #fff; border-radius: 16px; padding: 14px 18px; display: flex; flex-direction: column; gap: 6px">
-<label for="paxrange" style="display: flex; justify-content: space-between; font: 600 14px Montserrat, sans-serif">How many travelling? <span style="color: #E3242B">{{ pax }} {{ paxWord }}</span></label>
+<!-- ========== FLEET ========== -->
+<section id="fleet" class="sec fl">
+<div class="wrap">
+<div class="sec-head split-head">
+<div class="rv"><span class="eyebrow">Our Fleet</span><h2 class="h2">Choose the right ride for your group</h2><p class="lead">Set your group size and we highlight the vehicle that fits best.</p></div>
+<div class="paxbox rv" data-d="1">
+<label for="paxrange"><span>How many travelling?</span><b>{{ pax }} {{ paxWord }}</b></label>
 <input id="paxrange" type="range" min="1" max="30" value="{{ pax }}" onChange="{{ setPaxRange }}">
+<div class="paxscale"><span>1</span><span>10</span><span>20</span><span>30</span></div>
 </div>
 </div>
-<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
-<sc-for list="{{ fleet }}" as="v" hint-placeholder-count="4">
-<article class="fcard {{ v.cls }}">
-<div style="position: relative; height: 170px; overflow: hidden">
-<img decoding="async" src="{{ v.img }}" alt="{{ v.name }}" style="width: 100%; height: 100%; object-fit: cover; display: block">
-<sc-if value="{{ v.best }}" hint-placeholder-val="{{ false }}"><span class="recbadge">BEST FIT FOR {{ pax }}</span></sc-if>
-</div>
-<div style="padding: 18px; display: flex; flex-direction: column; gap: 12px; flex: 1">
-<div>
-<h3 class="h" style="margin: 0; font-size: 18px; font-weight: 700">{{ v.name }}</h3>
-<p style="margin: 4px 0 0; font-size: 13px; color: #5B6577">{{ v.desc }}</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 6px">
-<sc-for list="{{ v.specs }}" as="sp" hint-placeholder-count="3"><span style="font-size: 12px; font-weight: 500; padding: 5px 10px; border-radius: 8px; background: #F1F4F8; color: #2B364A">{{ sp }}</span></sc-for>
-</div>
-<a class="btn {{ v.btnCls }}" href="#quote" onClick="{{ v.pick }}" style="margin-top: auto; min-height: 44px; font-size: 14px">{{ v.btnText }}</a>
+<div class="flgrid swipe">
+<sc-for list="{{ fleet }}" as="v" hint-placeholder-count="5">
+<article class="flc {{ v.cls }}" role="button" tabindex="0" aria-label="View full details for {{ v.name }}" onClick="{{ v.open }}" onKeyDown="{{ v.onKey }}">
+<div class="flc-img"><img decoding="async" src="{{ v.img }}" alt="{{ v.name }}"><sc-if value="{{ v.best }}" hint-placeholder-val="{{ false }}"><span class="flc-best">Best fit for {{ pax }}</span></sc-if></div>
+<div class="flc-body">
+<h3>{{ v.name }}</h3>
+<p>{{ v.desc }}</p>
+<ul class="flc-specs">
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>{{ v.seats }} seats</li>
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"></path></svg>AC</li>
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12v13H6zM9 7V4h6v3M6 12h12"></path></svg>{{ v.luggage }}</li>
+</ul>
+<span class="flc-btn {{ v.btnCls }}">{{ v.btnText }}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </div>
 </article>
 </sc-for>
 </div>
+
+<!-- compare table -->
+<div class="compare rv">
+<div class="compare-h"><h3>Compare vehicles at a glance</h3><span>Not sure? Call <a href="{{ tel }}">78049 66009</a> and we will suggest one.</span></div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Vehicle</th><th>Seats</th><th>AC</th><th>Safety</th><th>Best for</th><th>Luggage</th><th></th></tr></thead>
+<tbody>
+<sc-for list="{{ fleet }}" as="v" hint-placeholder-count="5">
+<tr class="{{ v.cls }}"><td><div class="tv"><img src="{{ v.img }}" alt="" loading="lazy" decoding="async"><b>{{ v.name }}</b></div></td><td><span class="seatpill">{{ v.seats }}</span></td><td>{{ v.ac }}</td><td>{{ v.safety }}</td><td>{{ v.ideal }}</td><td>{{ v.luggage }}</td><td><a class="tlink" href="#quote" onClick="{{ v.pick }}">Select →</a></td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</div>
+</div>
 </section>
 
-<!-- AMENITIES -->
-<section style="max-width: 1440px; margin: 0 auto; padding: 40px var(--gut) 64px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 40px; align-items: center">
-<img loading="lazy" decoding="async" src="img/arh_int.webp" alt="Tempo traveller interior with leather pushback seats and ambient lighting" style="width: 100%; height: 340px; object-fit: cover; border-radius: 24px; display: block">
-<div style="display: flex; flex-direction: column; gap: 22px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<span style="font: 700 13px Montserrat, sans-serif; color: #E3242B; letter-spacing: .04em">TRAVEL IN COMFORT</span>
-<h2 class="h d" style="margin: 0; font-size: clamp(34px, 4.2vw, 50px); color: #0B6FBE">Premium amenities</h2>
-</div>
-<div class="grid2m" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
+<!-- ========== AMENITIES ========== -->
+<section class="sec amen">
+<div class="wrap amen-in">
+<div class="amen-img rv"><img loading="lazy" decoding="async" src="img/arh_int.jpg" alt="Luxury Force Urbania and Tempo Traveller cabin with quilted leather pushback seats and warm ambient lighting"><span class="amen-badge"><b>Premium cabin</b><span>Pushback seats · AC · ambient lights</span></span></div>
+<div class="amen-copy">
+<div class="rv"><span class="eyebrow">Travel in comfort</span><h2 class="h2">Premium amenities</h2><p class="lead">Every trip is planned for comfort, whether it is a short city ride or a long outstation tour.</p></div>
+<div class="agrid">
 <sc-for list="{{ amenities }}" as="a" hint-placeholder-count="6">
-<div style="display: flex; gap: 12px; align-items: flex-start">
-<span style="width: 42px; height: 42px; border-radius: 12px; background: #fff; color: #E3242B; display: flex; align-items: center; justify-content: center; flex: none; box-shadow: 0 6px 16px -10px rgba(15,27,45,.4)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ a.icon }}"></path></svg></span>
-<div><div class="h" style="font-weight: 600; font-size: 15px">{{ a.title }}</div><div style="font-size: 13px; color: #5B6577">{{ a.sub }}</div></div>
-</div>
+<div class="aitem rv"><span class="aic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ a.icon }}"></path></svg></span><div><b>{{ a.title }}</b><span>{{ a.sub }}</span></div></div>
 </sc-for>
 </div>
 </div>
 </div>
 </section>
 
-<!-- SERVICES -->
-<section id="services" style="background: #EEF6FD">
-<div style="max-width: 1440px; margin: 0 auto; padding: 64px var(--gut); display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
-<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px">
-<span style="font: 700 13px Montserrat, sans-serif; color: #C41A20; letter-spacing: .04em">OUR SERVICES</span>
-<h2 class="h d" style="margin: 0; font-size: clamp(34px, 4.2vw, 50px); color: #0B6FBE">Travel solutions for every occasion</h2>
-<p style="margin: 0; color: #4B5568; line-height: 1.6">Flexible, safe and comfortable transport from Raipur. Tap a service to ask about it on WhatsApp.</p>
-</div>
-<div class="swipe" style="flex: 999 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
-<sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
-<a class="svc" href="{{ s.wa }}" target="_blank" rel="noopener">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E3242B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ s.icon }}"></path></svg>
-<span class="h" style="font-weight: 700; font-size: 17px">{{ s.title }}</span>
-<span style="font-size: 13px; color: #5B6577; line-height: 1.5">{{ s.sub }}</span>
-<span style="font: 600 13px Montserrat, sans-serif; color: #C41A20; display: inline-flex; gap: 6px; align-items: center">Ask about this <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+<!-- ========== SERVICES ========== -->
+<section id="services" class="sec services">
+<div class="wrap">
+<div class="sec-head center rv"><span class="eyebrow">Our Services</span><h2 class="h2">Travel solutions for every occasion</h2><p class="lead">Tell us the occasion and we will match the vehicle, route and timing.</p></div>
+<div class="sgrid swipe">
+<sc-for list="{{ services }}" as="s" hint-placeholder-count="6">
+<a class="svc rv" href="{{ s.wa }}" onClick="{{ s.open }}">
+<span class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ s.icon }}"></path></svg></span>
+<b>{{ s.title }}</b>
+<span class="svc-sub">{{ s.sub }}</span>
+<span class="svc-go">View details &amp; choose <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </a>
 </sc-for>
 </div>
 </div>
 </section>
 
-<!-- ROUTES -->
-<section id="routes" style="max-width: 1440px; margin: 0 auto; padding: 64px var(--gut)">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 18px; margin-bottom: 26px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<span style="font: 700 13px Montserrat, sans-serif; color: #E3242B; letter-spacing: .04em">POPULAR ROUTES</span>
-<h2 class="h d" style="margin: 0; font-size: clamp(34px, 4.2vw, 50px); color: #0B6FBE">Frequently travelled destinations</h2>
+<!-- ========== WHY CHOOSE US ========== -->
+<section class="why">
+<div class="wrap">
+<div class="sec-head center light rv"><span class="eyebrow">Why Arhan</span><h2 class="h2">Why travellers choose us</h2></div>
+<div class="wgrid">
+<sc-for list="{{ why }}" as="w" hint-placeholder-count="6">
+<div class="witem rv"><span class="wic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ w.icon }}"></path></svg></span><div><b>{{ w.title }}</b><p>{{ w.sub }}</p></div></div>
+</sc-for>
 </div>
-<p style="margin: 0; color: #5B6577; max-width: 340px; font-size: 14px">Tap a destination and we'll fill it into your quote form.</p>
 </div>
-<div class="swipe swipe-md" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px">
+</section>
+
+<!-- ========== ROUTES ========== -->
+<section id="routes" class="sec">
+<div class="wrap">
+<div class="sec-head split-head">
+<div class="rv"><span class="eyebrow">Popular Routes</span><h2 class="h2">Frequently travelled destinations</h2><p class="lead">Tap a destination to fill it into the quote form.</p></div>
+<a class="btn btn-outline rv" href="#quote" onClick="{{ openQuote }}">Plan a custom route</a>
+</div>
+<div class="rgrid swipe swipe-md">
 <sc-for list="{{ routes }}" as="r" hint-placeholder-count="6">
-<a class="route" href="#quote" onClick="{{ r.pick }}" aria-label="Plan a trip from Raipur to {{ r.to }}">
+<a class="route rv" href="#quote" onClick="{{ r.pick }}" aria-label="Plan a trip from Raipur to {{ r.to }}">
 <img decoding="async" src="{{ r.img }}" alt="">
-<span class="rlabel">
-<span style="display: block; font: 500 12px Montserrat, sans-serif; color: #C9D2E0">Raipur ⇄</span>
-<span class="h" style="display: block; font-weight: 700; font-size: 17px">{{ r.to }}</span>
-<span class="rcta">Plan this trip →</span>
-</span>
+<span class="rlabel"><span class="rfrom">Raipur ⇄</span><b>{{ r.to }}</b><span class="rcta">Plan this trip →</span></span>
 </a>
 </sc-for>
 </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section style="background: #fff; border-top: 1px solid #E6EDF5; border-bottom: 1px solid #E6EDF5">
-<div style="max-width: 1440px; margin: 0 auto; padding: 64px var(--gut)">
-<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px">
-<span style="font: 700 13px Montserrat, sans-serif; color: #E3242B; letter-spacing: .08em">HOW BOOKING WORKS</span>
-<h2 class="h d" style="margin: 0; font-size: clamp(32px, 4vw, 48px); color: #0B6FBE">Book your ride in 3 easy steps</h2>
-<div class="redline" style="width: 140px"></div>
-</div>
-<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div class="hstep"><span class="hnum" aria-hidden="true">01</span><span style="width: 50px; height: 50px; border-radius: 14px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"></path></svg></span><span class="h" style="font-size: 18px">Share your trip</span><span style="font-size: 14px; color: #5B6577; line-height: 1.6">Pickup, destination, date and group size — in the quote form or a quick call.</span></div>
-<div class="hstep"><span class="hnum" aria-hidden="true">02</span><span style="width: 50px; height: 50px; border-radius: 14px; background: #FDECEC; color: #E3242B; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path></svg></span><span class="h" style="font-size: 18px">Get your quote</span><span style="font-size: 14px; color: #5B6577; line-height: 1.6">We reply on WhatsApp with the right vehicle and a clear price.</span></div>
-<div class="hstep"><span class="hnum" aria-hidden="true">03</span><span style="width: 50px; height: 50px; border-radius: 14px; background: #E6F2FC; color: #0B6FBE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17a2 2 0 1 0 4 0 2 2 0 1 0-4 0M15 17a2 2 0 1 0 4 0 2 2 0 1 0-4 0M3 17V6h11v11M14 10h4l3 3v4h-2M9 17h6"></path></svg></span><span class="h" style="font-size: 18px">Ride &amp; relax</span><span style="font-size: 14px; color: #5B6577; line-height: 1.6">Confirm, and your vehicle arrives on time at your doorstep.</span></div>
-</div>
 </div>
 </section>
 
-<!-- FAQ -->
-<section id="faq" style="max-width: 860px; margin: 0 auto; padding: 64px var(--gut) 72px">
-<h2 class="h d" style="margin: 0 0 24px; text-align: center; font-size: clamp(32px, 4vw, 46px); color: #0B6FBE">Questions, answered</h2>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
-<div class="faq">
-<button type="button" class="faqq" aria-expanded="{{ f.open }}" onClick="{{ f.toggle }}">{{ f.q }}
-<svg class="chev {{ f.cls }}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E3242B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
-</button>
-<sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; padding: 0 20px 18px; color: #4B5568; line-height: 1.65; font-size: 14px">{{ f.a }}</p>
-</sc-if>
+<!-- ========== HOW IT WORKS ========== -->
+<section id="how" class="sec how">
+<div class="wrap how-in">
+<div class="how-main">
+<div class="sec-head rv"><span class="eyebrow">How Booking Works</span><h2 class="h2">Book your ride in 3 easy steps</h2></div>
+<ol class="steps">
+<sc-for list="{{ steps }}" as="st" hint-placeholder-count="3">
+<li class="step rv"><span class="step-n">{{ st.n }}</span><span class="step-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ st.icon }}"></path></svg></span><div><b>{{ st.title }}</b><p>{{ st.sub }}</p></div></li>
+</sc-for>
+</ol>
+</div>
+<aside class="checkcard rv">
+<span class="eyebrow">Before you book</span>
+<h3>What to share for a quick quote</h3>
+<ul><sc-for list="{{ checklist }}" as="c" hint-placeholder-count="5"><li>{{ c }}</li></sc-for></ul>
+<a class="btn btn-red btn-block" href="#quote" onClick="{{ openQuote }}">Fill the quote form</a>
+<a class="btn btn-outline btn-block" href="{{ tel }}">Or call 78049 66009</a>
+</aside>
+</div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq" class="sec faqsec">
+<div class="wrap faq-in">
+<div class="faq-side rv">
+<span class="eyebrow">FAQ</span>
+<h2 class="h2">Questions, answered</h2>
+<p class="lead">Still unsure about something? We are a call or a message away.</p>
+<div class="contact-mini">
+<a href="{{ tel }}"><span class="cm-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><span><small>Call</small>{{ phone }}</span></a>
+<a href="{{ waGeneral }}" target="_blank" rel="noopener"><span class="cm-ic wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg></span><span><small>WhatsApp</small>Chat with us</span></a>
+</div>
+</div>
+<div class="faqs">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="5">
+<div class="faq {{ f.cls }} rv">
+<button type="button" class="faqq" aria-expanded="{{ f.open }}" onClick="{{ f.toggle }}">{{ f.q }}<span class="faq-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></span></button>
+<sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}"><p class="faqa">{{ f.a }}</p></sc-if>
 </div>
 </sc-for>
 </div>
-</section>
-
-<!-- CTA -->
-<section style="max-width: 1440px; margin: 0 auto; padding: 0 var(--gut) 64px">
-<div style="border-radius: 26px; background: linear-gradient(100deg,#0A2540 0%,#0B6FBE 55%,#C41A20 140%); color: #fff; padding: clamp(26px, 4vw, 44px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
-<div style="display: flex; flex-direction: column; gap: 10px; max-width: 560px">
-<h2 class="h d" style="margin: 0; font-size: clamp(34px, 4.2vw, 50px)">Get your travel quote now!</h2>
-<p style="margin: 0; color: #D5DCE8">Tell us your travel plan and get a quick, best-price quote on WhatsApp.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: #CDEBFF; padding-top: 4px"><span>✓ Quick response</span><span>✓ Transparent pricing</span><span>✓ Customised travel plans</span></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="btn" href="{{ waGeneral }}" target="_blank" rel="noopener" style="background: #fff; color: #0A2540">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25A85A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path></svg>
-Chat on WhatsApp</a>
-<a class="btn btn-line" href="tel:+917804966009">Call now</a>
-</div>
 </div>
 </section>
 
-<!-- FOOTER -->
-<footer id="contact" style="background: #063E75; color: #C9D2E0">
-<div style="max-width: 1440px; margin: 0 auto; padding: 56px var(--gut) 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<div style="background: #fff; border-radius: 18px; padding: 12px 16px; align-self: flex-start"><img loading="lazy" decoding="async" src="img/arhan_full.png" alt="Arhan Traveller &amp; Taxi" style="height: 86px; width: auto; display: block"></div>
-<p style="margin: 0; font-size: 14px; line-height: 1.6">Your trusted travel partner in Raipur for group travel, taxi rides, family trips and outstation journeys.</p>
+<!-- ========== CTA ========== -->
+<section class="wrap ctawrap">
+<div class="cta rv">
+<svg class="cta-swirl" viewBox="0 0 400 400" aria-hidden="true"><path d="M60 330 C20 200 90 70 230 60 C330 54 380 120 360 190" fill="none" stroke="#E3242B" stroke-width="22" stroke-linecap="round"/><path d="M110 340 C80 240 130 140 230 130 C300 124 330 170 318 220" fill="none" stroke="#1FA8F0" stroke-width="14" stroke-linecap="round"/></svg>
+<div class="cta-copy">
+<h2 class="h2">Get your travel quote now!</h2>
+<p>Tell us your travel plan and get a quick, best-price quote on WhatsApp.</p>
+<ul class="hero-ticks"><li>Quick response</li><li>Transparent pricing</li><li>Customised travel plans</li></ul>
 </div>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
-<span class="h" style="color: #fff; font-weight: 600">Quick links</span>
-<a href="#fleet" style="color: #C9D2E0; text-decoration: none">Our fleet</a>
-<a href="#services" style="color: #C9D2E0; text-decoration: none">Services</a>
-<a href="#routes" style="color: #C9D2E0; text-decoration: none">Popular routes</a>
-<a href="#quote" style="color: #C9D2E0; text-decoration: none">Get a quote</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px">
-<span class="h" style="color: #fff; font-weight: 600">Get in touch</span>
-<a href="tel:+917804966009" style="color: #C9D2E0; text-decoration: none">+91 78049 66009</a>
-<a href="mailto:arhaantravelers@gmail.com" style="color: #C9D2E0; text-decoration: none">arhaantravelers@gmail.com</a>
-<span style="line-height: 1.6">SLT Water Front, Shop No. 10, Jivan Vihar Colony, Raipur – 492001, Chhattisgarh</span>
+<div class="cta-btns">
+<a class="btn btn-white btn-lg" href="{{ waGeneral }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#25A85A" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>Chat on WhatsApp</a>
+<a class="btn btn-glass btn-lg" href="{{ tel }}">Call now</a>
 </div>
 </div>
-<div style="max-width: 1440px; margin: 0 auto; padding: 18px var(--gut) 90px; border-top: 1px solid rgba(255,255,255,.12); font-size: 12px; color: #B5C6DA; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
-<span>© Arhan Traveller &amp; Taxi · Raipur</span>
-<span>Designed &amp; developed by <a href="https://www.instagram.com/dev.umxie/" target="_blank" rel="noopener noreferrer" style="color: #fff; font-weight: 600; text-decoration: none">developer-umxie</a></span>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer id="contact" class="foot">
+<div class="wrap foot-grid">
+<div class="foot-brand">
+<div class="foot-logo"><img loading="lazy" decoding="async" src="img/arhan_logo.webp" alt="Arhan Traveller &amp; Taxi"></div>
+<p>Your trusted travel partner in Raipur for group travel, taxi rides, family trips and outstation journeys.</p>
+</div>
+<div class="foot-col">
+<b>Quick links</b>
+<a href="#fleet">Our fleet</a><a href="#services">Services</a><a href="#routes">Popular routes</a><a href="#how">How it works</a><a href="#quote" onClick="{{ openQuote }}">Get a quote</a>
+</div>
+<div class="foot-col">
+<b>Our vehicles</b>
+<sc-for list="{{ fleet }}" as="v" hint-placeholder-count="5"><a href="#quote" onClick="{{ v.pick }}">{{ v.short }}</a></sc-for>
+</div>
+<div class="foot-col foot-contact">
+<b>Get in touch</b>
+<a href="{{ tel }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>{{ phone }}</a>
+<a href="mailto:{{ email }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 7l8 6 8-6"></path></svg>{{ email }}</a>
+<a href="{{ mapUrl }}" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"></path></svg>{{ address }}</a>
+<a class="maplink" href="{{ mapUrl }}" target="_blank" rel="noopener">Open in Google Maps →</a>
+</div>
+</div>
+<div class="foot-bottom">
+<div class="wrap foot-bottom-in">
+<span>© Arhan Traveller &amp; Taxi · Raipur, Chhattisgarh</span>
+<span>Designed &amp; Developed by <a href="https://www.instagram.com/dev.umxie/" target="_blank" rel="noopener">developer-umxie</a></span>
+</div>
 </div>
 </footer>
 
-<!-- MOBILE ACTION BAR -->
-<div class="mbar" style="position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; gap: 10px; padding: 8px; border-radius: 18px; background: rgba(6,62,117,.96); box-shadow: 0 16px 40px -12px rgba(0,0,0,.5)">
-<a class="btn" href="tel:+917804966009" style="flex: 1; background: rgba(255,255,255,.1); color: #fff; min-height: 48px">Call</a>
-<a class="btn btn-or" href="{{ waGeneral }}" target="_blank" rel="noopener" style="flex: 2; min-height: 48px">WhatsApp Quote</a>
+<!-- floating WhatsApp (desktop & tablet) -->
+<a class="fab" href="{{ waGeneral }}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg></a>
+
+<!-- mobile action bar -->
+<div class="mbar">
+<a class="btn mbar-call" href="{{ tel }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Call</a>
+<a class="btn btn-wa mbar-wa" href="{{ waGeneral }}" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>WhatsApp Quote</a>
 </div>
+
+<!-- ========== ROUTE DETAIL POP-UP MODAL ========== -->
+<sc-if value="{{ routeOpen }}" hint-placeholder-val="{{ false }}">
+<div class="mwrap" onClick="{{ closeRouteBackdrop }}">
+<div class="mcard mcard-route" role="dialog" aria-modal="true" aria-labelledby="rmodal-title" tabindex="-1">
+<div class="mcard-side">
+<div class="mside-photo"><img src="{{ activeRoute.img }}" alt="{{ activeRoute.to }}"></div>
+<div class="mside-pills">
+<span class="mpill">{{ activeRoute.kind }}</span>
+<span class="mpill mpill-blue">{{ activeRoute.dist }}</span>
+</div>
+<div class="mside-head">
+<small>Raipur ⇄ Outstation Route</small>
+<h3 id="rmodal-title">{{ activeRoute.to }}</h3>
+<p>{{ activeRoute.overview }}</p>
+</div>
+<div class="mside-places-wrap">
+<small>Key stops &amp; attractions</small>
+<div class="mside-places"><sc-for list="{{ activeRoute.places }}" as="pl" hint-placeholder-count="5"><span class="mplace">{{ pl }}</span></sc-for></div>
+</div>
+</div>
+<div class="mcard-main">
+<div class="mmain-top">
+<div><span class="mmain-eyebrow">Route &amp; Booking</span><b>Plan this journey</b></div>
+<button type="button" class="mclose" aria-label="Close route details" onClick="{{ closeRoute }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</div>
+<div class="mspec-grid">
+<div class="mspec"><b>Distance</b><span>{{ activeRoute.distance }}</span></div>
+<div class="mspec"><b>Travel Time</b><span>{{ activeRoute.duration }}</span></div>
+<div class="mspec"><b>Ideal Plan</b><span>{{ activeRoute.idealStay }}</span></div>
+<div class="mspec"><b>Best Season</b><span>{{ activeRoute.bestTime }}</span></div>
+</div>
+<div class="msec">
+<small>1. Choose trip type</small>
+<div class="mchips" role="group" aria-label="Route trip type">
+<sc-for list="{{ activeRoute.trips }}" as="tp" hint-placeholder-count="2"><button type="button" class="mchip {{ tp.cls }}" aria-pressed="{{ tp.on }}" onClick="{{ tp.pick }}">{{ tp.label }}</button></sc-for>
+</div>
+</div>
+<div class="msec">
+<small>2. Choose your vehicle</small>
+<div class="mvehs" role="group" aria-label="Route vehicle">
+<sc-for list="{{ activeRoute.vehicles }}" as="v" hint-placeholder-count="5"><button type="button" class="mveh {{ v.cls }}" aria-pressed="{{ v.on }}" onClick="{{ v.pick }}"><b>{{ v.label }}</b><span>{{ v.seats }}</span></button></sc-for>
+</div>
+</div>
+<div class="mact">
+<a class="btn btn-wa btn-lg btn-block" href="{{ activeRoute.wa }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>Continue to WhatsApp</a>
+<div class="mfoot">
+<button type="button" class="malt" onClick="{{ activeRoute.toQuote }}">Enter travel dates in quote form →</button>
+<span>Call <a href="{{ tel }}">78049 66009</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ========== VEHICLE DETAIL POP-UP MODAL ========== -->
+<sc-if value="{{ vehicleOpen }}" hint-placeholder-val="{{ false }}">
+<div class="mwrap" onClick="{{ closeVehicleBackdrop }}">
+<div class="mcard mcard-veh" role="dialog" aria-modal="true" aria-labelledby="vmodal-title" tabindex="-1">
+<div class="mcard-side">
+<div class="mside-photo"><img src="{{ activeVeh.img }}" alt="{{ activeVeh.name }}"></div>
+<div class="mside-pills">
+<span class="mpill">{{ activeVeh.tag }}</span>
+<span class="mpill mpill-blue">{{ activeVeh.seats }} seats</span>
+<sc-if value="{{ activeVeh.isBest }}" hint-placeholder-val="{{ false }}"><span class="mpill mpill-red">★ Best fit ({{ pax }})</span></sc-if>
+</div>
+<div class="mside-head">
+<small>Arhan Fleet Showcase</small>
+<h3 id="vmodal-title">{{ activeVeh.name }}</h3>
+<p>{{ activeVeh.overview }}</p>
+</div>
+<ul class="mside-list">
+<sc-for list="{{ activeVeh.notes }}" as="nt" hint-placeholder-count="3"><li>{{ nt }}</li></sc-for>
+</ul>
+</div>
+<div class="mcard-main">
+<div class="mmain-top">
+<div><span class="mmain-eyebrow">Full Specifications</span><b>{{ activeVeh.ideal }}</b></div>
+<button type="button" class="mclose" aria-label="Close vehicle details" onClick="{{ closeVehicle }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</div>
+<div class="mspec-grid">
+<div class="mspec"><b>Seating &amp; Layout</b><span>{{ activeVeh.seatingDetail }}</span></div>
+<div class="mspec"><b>Air Conditioning</b><span>{{ activeVeh.acDetail }}</span></div>
+<div class="mspec"><b>Safety &amp; Braking</b><span>{{ activeVeh.safetyDetail }}</span></div>
+<div class="mspec"><b>Luggage Space</b><span>{{ activeVeh.luggage }}</span></div>
+<div class="mspec"><b>Cabin &amp; Comfort</b><span>{{ activeVeh.cabin }}</span></div>
+<div class="mspec"><b>Onboard Features</b><span>{{ activeVeh.features }}</span></div>
+</div>
+<div class="msec">
+<small>Select trip type to continue</small>
+<div class="mchips" role="group" aria-label="Trip type">
+<sc-for list="{{ activeVeh.trips }}" as="tp" hint-placeholder-count="4"><button type="button" class="mchip {{ tp.cls }}" aria-pressed="{{ tp.on }}" onClick="{{ tp.pick }}">{{ tp.label }}</button></sc-for>
+</div>
+</div>
+<div class="mact">
+<a class="btn btn-wa btn-lg btn-block" href="{{ activeVeh.wa }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>Continue to WhatsApp</a>
+<div class="mfoot">
+<button type="button" class="malt" onClick="{{ activeVeh.toQuote }}">Enter date &amp; route in quote form →</button>
+<span>Call <a href="{{ tel }}">78049 66009</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ========== SERVICE DETAIL POP-UP MODAL ========== -->
+<sc-if value="{{ serviceOpen }}" hint-placeholder-val="{{ false }}">
+<div class="mwrap" onClick="{{ closeServiceBackdrop }}">
+<div class="mcard mcard-svc" role="dialog" aria-modal="true" aria-labelledby="smodal-title" tabindex="-1">
+<div class="mcard-side">
+<span class="mside-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ activeSvc.icon }}"></path></svg></span>
+<div class="mside-head">
+<small>Occasion Service</small>
+<h3 id="smodal-title">{{ activeSvc.title }}</h3>
+<p>{{ activeSvc.detail }}</p>
+</div>
+<ul class="mside-list">
+<sc-for list="{{ activeSvc.points }}" as="pt" hint-placeholder-count="3"><li>{{ pt }}</li></sc-for>
+</ul>
+</div>
+<div class="mcard-main">
+<div class="mmain-top">
+<div><span class="mmain-eyebrow">Customize Booking</span><b>{{ activeSvc.sub }}</b></div>
+<button type="button" class="mclose" aria-label="Close service details" onClick="{{ closeService }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</div>
+<div class="msec">
+<small>1. Choose trip option</small>
+<div class="mchips" role="group" aria-label="Service option">
+<sc-for list="{{ activeSvc.options }}" as="op" hint-placeholder-count="3"><button type="button" class="mchip {{ op.cls }}" aria-pressed="{{ op.on }}" onClick="{{ op.pick }}">{{ op.label }}</button></sc-for>
+</div>
+</div>
+<div class="msec">
+<small>2. Choose your vehicle</small>
+<div class="mvehs" role="group" aria-label="Vehicle choice">
+<sc-for list="{{ activeSvc.vehicles }}" as="v" hint-placeholder-count="6"><button type="button" class="mveh {{ v.cls }}" aria-pressed="{{ v.on }}" onClick="{{ v.pick }}"><b>{{ v.label }}</b><span>{{ v.seats }}</span></button></sc-for>
+</div>
+</div>
+<div class="mact">
+<a class="btn btn-wa btn-lg btn-block" href="{{ activeSvc.wa }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>Continue to WhatsApp</a>
+<div class="mfoot">
+<button type="button" class="malt" onClick="{{ activeSvc.toQuote }}">Or enter exact date &amp; route →</button>
+<span>Call <a href="{{ tel }}">78049 66009</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ========== QUOTE POP-UP MODAL ========== -->
+<sc-if value="{{ quoteOpen }}" hint-placeholder-val="{{ false }}">
+<div class="mwrap" onClick="{{ closeQuoteBackdrop }}">
+<div class="mcard mcard-quote {{ readyCls }}" role="dialog" aria-modal="true" aria-labelledby="qmodal-title" tabindex="-1">
+<div class="mcard-side">
+<div class="mside-head">
+<small>Arhan Traveller &amp; Taxi</small>
+<h3 id="qmodal-title">Instant Trip Quote</h3>
+<p>Share your travel plan and get a clear, best-price quote directly on WhatsApp.</p>
+</div>
+<div class="mq-summary">
+<div><small>Route</small><b>{{ fromDisplay }} → {{ toDisplay }}</b></div>
+<div><small>Trip &amp; Group</small><b>{{ tripLabel }} · {{ pax }} {{ paxWord }}</b></div>
+<div><small>Vehicle</small><b>{{ vName }}</b></div>
+</div>
+<a class="mq-call" href="{{ tel }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span><small>Need help? Call now</small>78049 66009</span></a>
+</div>
+<div class="mcard-main">
+<div class="mmain-top">
+<div><span class="mmain-eyebrow">Trip Details</span><b>Fill in &amp; send on WhatsApp</b></div>
+<button type="button" class="mclose" aria-label="Close quote form" onClick="{{ closeQuote }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</div>
+<div class="utabs" role="group" aria-label="Trip type">
+<sc-for list="{{ tripTypes }}" as="t" hint-placeholder-count="4"><button type="button" class="utab {{ t.cls }}" aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for>
+</div>
+<div class="bfields">
+<div class="broute">
+<label class="bf"><span class="bf-dot"></span><span class="bf-in"><small>From</small><input type="text" placeholder="Pickup location" value="{{ from }}" onChange="{{ setFrom }}"></span></label>
+<label class="bf"><span class="bf-dot red"></span><span class="bf-in"><small>{{ toLabel }}</small><input type="text" placeholder="{{ toPlaceholder }}" value="{{ to }}" onChange="{{ setTo }}"></span></label>
+<button type="button" class="bswap" aria-label="Swap pickup and destination" onClick="{{ swap }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"></path></svg></button>
+</div>
+<div class="brow">
+<label class="bf2"><small>Travel date</small><input type="date" value="{{ date }}" onChange="{{ setDate }}"></label>
+<sc-if value="{{ isRound }}" hint-placeholder-val="{{ false }}"><label class="bf2"><small>Return date</small><input type="date" value="{{ ret }}" onChange="{{ setRet }}"></label></sc-if>
+</div>
+<div class="brow">
+<div class="bf2"><small>Travellers</small><div class="pax"><button type="button" class="stepper" aria-label="Fewer travellers" onClick="{{ dec }}">−</button><strong aria-live="polite">{{ pax }}</strong><button type="button" class="stepper" aria-label="More travellers" onClick="{{ inc }}">+</button></div></div>
+<label class="bf2"><small>Vehicle</small><select value="{{ vehicleId }}" onChange="{{ setVehicle }}"><sc-for list="{{ vehicleOptions }}" as="v" hint-placeholder-count="5"><option value="{{ v.id }}">{{ v.short }}</option></sc-for></select></label>
+</div>
+</div>
+<div class="bhint {{ hintCls }}"><span class="hint-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ hintIcon }}"></path></svg></span><span aria-live="polite">{{ hint }}</span></div>
+<a class="btn btn-wa btn-lg btn-block" href="{{ waQuote }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg>Get Quote on WhatsApp</a>
+</div>
+</div>
+</div>
+</sc-if>
 
 </div>
 </script>
 
-<script src="js/runtime.js" defer></script>
-<script src="js/script.js" defer></script>
+  <script src="js/runtime.js" defer></script>
+  <script src="js/script.js" defer></script>
+  <script src="js/motion.js" defer></script>
 </body>
+
 </html>
